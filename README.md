@@ -1,14 +1,14 @@
-TalentBridge – Recruitment Management System
+# TalentBridge – Recruitment Management System
 
 A Salesforce-based recruitment management application designed to streamline job openings, candidate management, applications, recruiter operations and hiring workflows.
 
-Project Overview
+## Project Overview
 
 TalentBridge is a fictional Hyderabad-based staffing agency that connects IT professionals with client companies. This project focuses on developing a centralized recruitment management solution using Salesforce.
 
 The implementation follows a structured, progressive approach, covering Salesforce administration, data modelling, automation, development, security and AI capabilities.
 
-Technology Stack
+## Technology Stack
 
 - Salesforce Platform
 - Salesforce Developer Edition
@@ -19,49 +19,52 @@ Technology Stack
 - Salesforce Flow
 - Git and GitHub
 
-Technologies will be incorporated as the project progresses.
+*Technologies will be incorporated as the project progresses.*
 
-Implementation & Learning Log
+---
 
-Chapter 1 – Salesforce Environment & Business Foundation
+# Implementation & Learning Log
 
-Unit 1.1 – Development Environment Setup
+## Chapter 1 – Salesforce Environment & Business Foundation
 
-Scope:
+### Unit 1.1 – Development Environment Setup
+
+**Scope:**
 - Created a Salesforce Developer Edition org.
 - Configured organization details and regional settings.
 - Explored Salesforce Lightning Experience and Setup.
 - Identified the Salesforce edition and development environment.
 
-Key Learning: Understanding the Salesforce development environment and navigating its administrative features.
+**Key Learning:** Understanding the Salesforce development environment and navigating its administrative features.
 
-Unit 1.2 – Understanding the Business Domain
+### Unit 1.2 – Understanding the Business Domain
 
 **Business Scenario:** TalentBridge recruitment operations.
 
-Scope:
+**Scope:**
 - Identified client companies as Accounts.
 - Explored the standard Account object.
 - Understood how Salesforce standard objects support CRM operations.
 
-Key Learning: Mapping real-world business entities to Salesforce standard objects.
+**Key Learning:** Mapping real-world business entities to Salesforce standard objects.
 
-Unit 1.3 – Initial Client Data Setup
+### Unit 1.3 – Initial Client Data Setup
 
-Scope:
+**Scope:**
 - Created Nimbus Software as a client Account.
 - Created Orbit Fintech as a client Account.
 - Added basic company information.
 
-Key Learning: Creating and managing business records using Salesforce standard objects.
+**Key Learning:** Creating and managing business records using Salesforce standard objects.
 
-Unit 1.4 – Development Documentation & Storage
+### Unit 1.4 – Development Documentation & Storage
 
-Scope:
+**Scope:**
 - Established a GitHub repository for project documentation.
 - Started tracking implementation progress.
 - Explored Salesforce data storage usage.
 
+---
 
 ## Upcoming Chapters
 
