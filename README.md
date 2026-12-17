@@ -66,6 +66,58 @@ The implementation follows a structured, progressive approach, covering Salesfor
 
 ---
 
+## Chapter 2 – Recruitment Data Model & Custom Objects
+
+### Unit 2.1 – Creating the Job Opening Object
+
+**What I worked on:**
+- Created a custom object called Job Opening to manage job vacancies received from client companies.
+- Set Job Title as the record name.
+- Enabled Reports, Activities and Search.
+- Created a custom tab to access Job Opening records.
+
+**What I learned:** How to create a custom object in Salesforce and when to use custom objects for business requirements.
+
+### Unit 2.2 – Creating Fields & Relationships
+
+**What I worked on:**
+- Created a Client field using a Lookup Relationship with the Account object.
+- Created a Status picklist with Open, On Hold and Closed values.
+- Set Open as the default status.
+- Created a Min Experience field using the Number data type.
+
+**Fields created:**
+
+| Field | API Name | Data Type |
+|---|---|---|
+| Client | `Client__c` | Lookup(Account) |
+| Status | `Status__c` | Picklist |
+| Min Experience | `Min_Experience__c` | Number(2,1) |
+
+**What I learned:** How Lookup Relationships connect custom objects with standard objects, and how field labels and API names are used in Salesforce.
+
+### Unit 2.3 – Adding Job Records & Creating List Views
+
+**What I worked on:**
+- Added Salesforce Developer, QA Engineer and Java Lead job openings.
+- Associated each job with its respective client Account.
+- Updated job statuses and minimum experience requirements.
+- Created an Open Jobs list view to display only open vacancies.
+- Configured the list view columns to show Job Title, Client and Min Experience.
+- Checked the related Job Openings under the Nimbus Software Account.
+
+**What I learned:** How to create records, filter them using list views and view related records through Lookup Relationships.
+
+### Key Concepts Practised
+- Salesforce Custom Objects and Fields
+- Lookup Relationships
+- Picklist and Number Fields
+- Field Labels and API Names
+- List Views and Filters
+- Account Related Lists
+
+**Chapter Outcome:** Built the initial job management structure for TalentBridge to organize client job openings in Salesforce instead of tracking them through spreadsheets.
+
 ## Upcoming Chapters
 
 - Chapter 2 – Recruitment Data Model & Custom Objects
